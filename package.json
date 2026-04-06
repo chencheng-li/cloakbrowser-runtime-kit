@@ -1,0 +1,25 @@
+{
+  "name": "cloakbrowser-runtime-kit",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "cbr": "./dist/cbr"
+  },
+  "scripts": {
+    "build": "bun build --compile src/cli.ts --outfile dist/cbr",
+    "dev": "bun run src/cli.ts",
+    "server": "bun run src/server.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cloakbrowser": "latest",
+    "playwright-core": "^1.58.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "bun-types": "latest",
+    "typescript": "^5.9.3"
+  }
+}
